@@ -6,7 +6,7 @@
 
 A **folder-based notes management system** built with PHP and MySQL for schools and institutions. Supports **role-based access**, **secure multi-file uploads**, and **scalable structure**.
 
----
+----------------
 
 ## 📌 Table of Contents
 
